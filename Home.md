@@ -7,6 +7,7 @@ Installationsanleitung für Windows
   - dann den vorgeschlagenen mirror ganz oben anklicken und Datei speichern,
   - beim Installer immer auf _next_ drücken, **aber**
   - CouchDB **nicht** als permanenten Dienst installieren.
+  ![](https://raw.githubusercontent.com/wiki/oreinecke/couchgis/Clipboard01.gif)
 
 3. CouchDB starten:
   - Startmenü &rArr; Programme &rArr; Apache CouchDB &rArr; Start CouchDB.
@@ -22,6 +23,7 @@ Installationsanleitung für Windows
   - rechts _to:_ &rArr; _Local database:_ auswählen,
   - `master` als Datenbanknamen eingeben,
   - auf _Replicate_ klicken.
+  ![](https://raw.githubusercontent.com/wiki/oreinecke/couchgis/Clipboard02.gif)
 
 5. Karte aufrufen:
   - <http://localhost:5984/master/_design/couchgis-v1.2.0-exp/index.html>
