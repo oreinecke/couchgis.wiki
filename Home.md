@@ -27,8 +27,24 @@ Installationsanleitung für Windows
 
 5. Karte aufrufen:
   - <http://localhost:5984/master/_design/couchgis-v1.2.0-exp/index.html>
-  - im Menü auf _map.html_ klicken und erst mal ganz lange warten; CouchDB muß ganz am Anfang die Inhalte aller Textfelder indizieren, damit diese später zum Nachschlagen benutzt werden können.
+  - im Menü auf _map.html_ klicken und erst mal ganz lange warten; CouchDB muß ganz am Anfang die Inhalte aller Textfelder     indizieren, damit diese später zum Nachschlagen benutzt werden können.
 
 6. (optional) Nachgucken, wie weit CouchDB mit der Indizierung ist:
   - <http://localhost:5984/_utils/status.html>
   - oder im Futon rechts auf _Status_ klicken.
+
+7. Datenbestand vom LSH laden **über HTTP-Proxy der HTW-Dresden**:
+  - im Futon links oben auf *_replicator* klicken,
+  - links oben auf _New Document_,
+  - rechts oben auf die Registerkarte _Source_,
+  - doppelt auf irgendeine Stelle im beigeunterlegten Source-Fenster,
+  - folgenden Schnipsel kopieren und anstelle des alten Texts einfügen:
+```json
+{"source":"http://BENUTZER:KENNWORT@lsh1908.selfhost.eu:5984/master",
+"proxy":"http://www-cache.htw-dresden.de:3128","create_target":true,
+"target":"master","continuous":true,"user_ctx":{"roles":["_admin"]}}
+```
+  - rechts oben auf die Registerkarte _Fields_ klicken,
+  - rechts neben _source_ doppelt auf meinen Platzhalter klicken und Benutzername/Kennwort eintragen,
+  - links oben auf _Save Document_ klicken,
+  - nach 10s die Seite neu laden; wenn alles glatt läuft, sollte _triggered_ oder _completed_ als *_replication_state* zu lesen sein. 
