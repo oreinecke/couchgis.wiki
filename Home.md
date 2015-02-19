@@ -35,7 +35,10 @@ Installationsanleitung für Windows
 
 7. Datenbestand vom LSH laden **über HTTP-Proxy der HTW-Dresden**:
   - im Futon links oben auf *_replicator* klicken,
+  ![](https://github.com/oreinecke/couchgis/wiki/Clipboard03.gif)
   - links oben auf _New Document_,
+
+  ![](https://github.com/oreinecke/couchgis/wiki/Clipboard04.gif)
   - rechts oben auf die Registerkarte _Source_,
   - doppelt auf irgendeine Stelle im beigeunterlegten Source-Fenster,
   - folgenden Schnipsel kopieren und anstelle des alten Texts einfügen:
@@ -45,6 +48,8 @@ Installationsanleitung für Windows
 "target":"master","continuous":true,"user_ctx":{"roles":["_admin"]}}
 ```
   - rechts oben auf die Registerkarte _Fields_ klicken,
+  ![](https://github.com/oreinecke/couchgis/wiki/Clipboard05.gif)
   - rechts neben _source_ doppelt auf meinen Platzhalter klicken und Benutzername/Kennwort eintragen,
   - links oben auf _Save Document_ klicken,
-  - nach 10s die Seite neu laden; wenn alles glatt läuft, sollte _triggered_ oder _completed_ als *_replication_state* zu lesen sein. 
+  - nach 10s die Seite neu laden; wenn alles glatt läuft, sollte _triggered_ oder _completed_ als *_replication_state* zu lesen sein.
+  ![](https://github.com/oreinecke/couchgis/wiki/Clipboard07.gif)
