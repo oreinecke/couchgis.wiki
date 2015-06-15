@@ -26,7 +26,7 @@ Installationsanleitung für Windows
   [![](https://github.com/oreinecke/couchgis/wiki/Clipboard02.gif)](https://github.com/oreinecke/couchgis/wiki/Clipboard02.gif)
 
 5. Karte aufrufen:
-  - <http://localhost:5984/master/_design/couchgis-v1.2.0-exp/index.html>
+  - <http://localhost:5984/master/_design/couchgis-v1.3.0/index.html>
   - im Menü auf _map.html_ klicken und erst mal ganz lange warten; CouchDB muß ganz am Anfang die Inhalte aller Textfelder     indizieren, damit diese später zum Nachschlagen benutzt werden können.
 
 6. (optional) Nachgucken, wie weit CouchDB mit der Indizierung ist:
